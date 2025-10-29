@@ -1,0 +1,5 @@
+{
+  "name": "BB's Boutique Website",
+  "description": "A modern online boutique platform with a built-in admin dashboard and e-commerce functionality. Customers can browse and purchase items, while admins manage inventory, customers, and sales.",
+  "requestFramePermissions": []
+}
